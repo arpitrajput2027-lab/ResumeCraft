@@ -1,0 +1,126 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Python Backend
+backend/venv/
+backend/.env
+
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+backend/*.db
+backend/resume_db.db
+backend/resume_db.db-journal
+
+# Backend uploads and exports
+backend/uploads/
+backend/exports/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/build/
+frontend/.nextjs/
+frontend/.vercel
+
+# Frontend logs
+frontend/npm-debug.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Testing
+.coverage
+.pytest_cache
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Node specific
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE Specific
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# OS Generated files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Development files
+.env.development.local
+.env.test.local
+
+# Backup files
+*.backup
+*.bkp
+
+# Keep these directories but ignore their contents (if they exist)
+# backend/uploads/.gitkeep
+# backend/exports/.gitkeep
