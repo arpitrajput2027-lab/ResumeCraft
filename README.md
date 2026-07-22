@@ -2,7 +2,7 @@
 
 A full-stack application for intelligent resume processing, editing, and exporting with a beautiful editorial design. Upload your PDF resume, let AI extract and structure the data, edit it in an intuitive interface, and export a professionally styled resume.
 
-## 🎯 Features
+## 🎯 Features.
 
 ### Backend (FastAPI)
 - **PDF Parsing**: Extract raw text from PDF uploads using PyMuPDF
