@@ -2,23 +2,23 @@
 
 @theme {
   /* Colors */
-  --color-cream: #faf8f4;
-  --color-card: #f4f0e8;
-  --color-card-hover: #f7f3ec;
-  --color-border-light: #ede8dd;
-  --color-border-dark: #e2dbd0;
+  --color-cream: #f9f9f9; /* Lighter page background */
+  --color-card: #ffffff; /* White cards */
+  --color-card-hover: #fcfcfc;
+  --color-border-light: #e5e7eb;
+  --color-border-dark: #d1d5db;
   
-  --color-text-primary: #1a1814;
-  --color-text-secondary: #3d3a35;
-  --color-text-muted: #6b6760;
-  --color-text-caption: #9b9690;
+  --color-text-primary: #111827; /* Darker text for readability */
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #6b7280;
+  --color-text-caption: #9ca3af;
   
-  --color-accent: #8b6a3e;
-  --color-accent-8: rgba(139, 106, 62, 0.08);
-  --color-accent-15: rgba(139, 106, 62, 0.15);
+  --color-accent: #2e7d32; /* Tsenta green brand color */
+  --color-accent-8: rgba(46, 125, 50, 0.08);
+  --color-accent-15: rgba(46, 125, 50, 0.15);
 
-  --color-hairline: rgba(26, 24, 20, 0.12);
-  --color-hairline-dark: rgba(26, 24, 20, 0.20);
+  --color-hairline: rgba(17, 24, 39, 0.08);
+  --color-hairline-dark: rgba(17, 24, 39, 0.15);
 
   /* Fonts */
   --font-serif: var(--font-cormorant), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
